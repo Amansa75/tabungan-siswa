@@ -1,0 +1,13 @@
+PASANG APLIKASI TABUNGAN SISWA DI HP
+
+1. Unggah SEMUA file di folder ini ke hosting HTTPS gratis, misalnya:
+   - Netlify Drop: buka app.netlify.com/drop lalu seret folder/zip ini.
+   - atau GitHub Pages / Cloudflare Pages.
+2. Buka alamat web yang diberikan di HP saat ONLINE (sekali saja agar tersimpan).
+3. Android (Chrome): menu titik tiga > "Instal aplikasi" / "Tambahkan ke layar utama".
+   iPhone (Safari): tombol Bagikan > "Tambah ke Layar Utama".
+4. Setelah itu aplikasi punya ikon, terbuka tanpa browser, dan bisa dipakai tanpa internet.
+
+Pindah data dari versi lama: di versi lama buka Data > Tampilkan cadangan, salin teks,
+lalu di aplikasi baru buka Data > tempel > Pulihkan dari teks.
+Rutin salin cadangan data karena data tersimpan di HP ini saja.
