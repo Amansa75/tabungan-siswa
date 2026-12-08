@@ -1,6 +1,6 @@
 {
-  "name": "Tabungan Siswa",
-  "short_name": "Tabungan",
+  "name": "KEUANGAN",
+  "short_name": "KEUANGAN",
   "description": "Pencatatan tabungan, pembayaran, dan buku besar sekolah",
   "start_url": "./",
   "scope": "./",
